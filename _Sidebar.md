@@ -1,16 +1,15 @@
 # REST API
-## 一. 通用部分
-* [调用方式说明](https://github.com/bitforexapi/API_Docs/wiki/%E8%B0%83%E7%94%A8%E6%96%B9%E5%BC%8F%E8%AF%B4%E6%98%8E)
-* [通用参数说明](https://github.com/bitstarcom/BitStar-API/wiki/通用参数说明)
-* [通用错误类型说明](https://github.com/bitstarcom/BitStar-API/wiki/通用错误类型说明)
-* [术语说明](https://github.com/bitstarcom/BitStar-API/wiki/术语说明)
-## 二. 行情部分Market
+## 一. 接口说明
+* [调用方式说明](https://github.com/bitforexapi/API_Docs/wiki/调用方式说明)
+* [返回值格式说明](https://github.com/bitforexapi/API_Docs/wiki/返回值格式说明)
+* [异常代码说明](https://github.com/bitforexapi/API_Docs/wiki/异常代码说明)
+## 二. 行情相关接口
 * [Ticker信息](https://github.com/bitstarcom/BitStar-API/wiki/Ticker信息)
 * [深度信息](https://github.com/bitstarcom/BitStar-API/wiki/深度信息)
 * [最新成交记录](https://github.com/bitstarcom/BitStar-API/wiki/最新成交记录)
 * [K线信息](https://github.com/bitstarcom/BitStar-API/wiki/K线信息)
 * [其他公共信息](https://github.com/bitstarcom/BitStar-API/wiki/其他公共信息)
-## 三. 用户资产部分Fund
+## 三. 交易相关接口
 * [用户主资产信息](https://github.com/bitstarcom/BitStar-API/wiki/用户主资产信息)
 * [用户子账号信息（合约资产）](https://github.com/bitstarcom/BitStar-API/wiki/用户子账号信息（合约资产）)
 * [主资产向子账号转入](https://github.com/bitstarcom/BitStar-API/wiki/主资产向子账号转入)
