@@ -1,6 +1,6 @@
 # REST API
 ## 一. 通用部分
-* [调用方式说明](https://github.com/bitstarcom/BitStar-API/wiki/调用方式说明)
+* [调用方式说明](https://github.com/bitforexapi/API_Docs/wiki/%E8%B0%83%E7%94%A8%E6%96%B9%E5%BC%8F%E8%AF%B4%E6%98%8E)
 * [通用参数说明](https://github.com/bitstarcom/BitStar-API/wiki/通用参数说明)
 * [通用错误类型说明](https://github.com/bitstarcom/BitStar-API/wiki/通用错误类型说明)
 * [术语说明](https://github.com/bitstarcom/BitStar-API/wiki/术语说明)
