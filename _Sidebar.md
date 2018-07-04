@@ -1,26 +1,24 @@
 # REST API
 ## 一. 接口说明
 * [调用方式说明](https://github.com/bitforexapi/API_Docs/wiki/调用方式说明)
+* [参数说明](https://github.com/bitforexapi/API_Docs/wiki/参数说明)
 * [返回值格式说明](https://github.com/bitforexapi/API_Docs/wiki/返回值格式说明)
 * [异常代码说明](https://github.com/bitforexapi/API_Docs/wiki/异常代码说明)
-## 二. 行情相关接口
-* [Ticker信息](https://github.com/bitstarcom/BitStar-API/wiki/Ticker信息)
-* [深度信息](https://github.com/bitstarcom/BitStar-API/wiki/深度信息)
-* [最新成交记录](https://github.com/bitstarcom/BitStar-API/wiki/最新成交记录)
-* [K线信息](https://github.com/bitstarcom/BitStar-API/wiki/K线信息)
-* [其他公共信息](https://github.com/bitstarcom/BitStar-API/wiki/其他公共信息)
-## 三. 交易相关接口
-* [用户主资产信息](https://github.com/bitstarcom/BitStar-API/wiki/用户主资产信息)
-* [用户子账号信息（合约资产）](https://github.com/bitstarcom/BitStar-API/wiki/用户子账号信息（合约资产）)
-* [主资产向子账号转入](https://github.com/bitstarcom/BitStar-API/wiki/主资产向子账号转入)
-* [子账号向主资产转出](https://github.com/bitstarcom/BitStar-API/wiki/子账号向主资产转出)
-## 四. 下单部分Trade
-* [下单](https://github.com/bitstarcom/BitStar-API/wiki/下单)
-* [撤销订单](https://github.com/bitstarcom/BitStar-API/wiki/撤销订单)
-* [查看单个订单信息](https://github.com/bitstarcom/BitStar-API/wiki/查看单个订单信息)
-* [查看委托中订单信息](https://github.com/bitstarcom/BitStar-API/wiki/查看委托中订单信息)
-* [查看最近完成订单信息](https://github.com/bitstarcom/BitStar-API/wiki/查看最近完成订单信息)
-* [查看持仓信息](https://github.com/bitstarcom/BitStar-API/wiki/查看持仓信息)
+## 二. 币币交易相关接口
+* [Symbol信息](https://github.com/bitforexapi/API_Docs/wiki/Symbol信息)
+* [Ticker信息](https://github.com/bitforexapi/API_Docs/wiki/Ticker信息)
+* [深度信息](https://github.com/bitforexapi/API_Docs/wiki/深度信息)
+* [成交记录信息](https://github.com/bitforexapi/API_Docs/wiki/成交记录信息)
+* [K线信息](https://github.com/bitforexapi/API_Docs/wiki/K线信息)
+* [单币种资产信息](https://github.com/bitforexapi/API_Docs/wiki/单币种资产信息)
+* [所有币种资产信息](https://github.com/bitforexapi/API_Docs/wiki/所有币种资产信息)
+* [下单](https://github.com/bitforexapi/API_Docs/wiki/下单)
+* [批量下单](https://github.com/bitforexapi/API_Docs/wiki/批量下单)
+* [撤销订单](https://github.com/bitforexapi/API_Docs/wiki/撤销订单)
+* [批量撤单](https://github.com/bitforexapi/API_Docs/wiki/批量撤单)
+* [撤销所有订单](https://github.com/bitforexapi/API_Docs/wiki/撤销所有订单)
+* [获取订单信息](https://github.com/bitforexapi/API_Docs/wiki/获取订单信息)
+* [批量获取订单信息](https://github.com/bitforexapi/API_Docs/wiki/批量获取订单信息)
 ## 五. API Demo
 * [Java](https://github.com/bitstarcom/APIDemo-java)
 * [Python](https://github.com/bitstarcom/APIDemo-Python)
