@@ -1,5 +1,7 @@
 > 接口地址：/api/v1/market/symbols  
 
+> 请求格式：GET
+
 > 参数  无
 
 > 示例
