@@ -20,5 +20,5 @@
 * [获取订单信息](https://github.com/bitforexapi/API_Docs/wiki/获取订单信息)
 * [批量获取订单信息](https://github.com/bitforexapi/API_Docs/wiki/批量获取订单信息)
 ## 三. API Demo
-* [Java](https://github.com/bitstarcom/APIDemo-java)
-* [Python](https://github.com/bitstarcom/APIDemo-Python)
+* [Java]()
+* [Python]()
