@@ -1,4 +1,4 @@
-> 接口地址：/api/v1/market/kline  
+> 接口地址：https://www.bitforex.com/api/v1/market/kline  
 
 > 请求格式：GET
 
