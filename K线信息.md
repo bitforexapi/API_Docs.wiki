@@ -6,7 +6,7 @@
 
 | 参数名 | 类型 | 是否必填 | 默认值 | 描述 |
 | --- | --- | --- | --- |--- |
-| symbol | String | 是 |-|交易对类型，如coin-usd-btc、coin-usd-eth等 |
+| symbol | String | 是 |-|交易对类型，如coin-usdt-btc、coin-usdt-eth等 |
 | ktype | String | 是 |-|K线类型：<br>1min：一分钟K线<br>5min：五分钟K线<br>15min：十五分钟K线<br>30min：三十分钟K线<br>1hour：一小时K线<br>2hour：二小时K线<br>4hour：四小时K线<br>12hour：十二小时K线<br>1day：每日K线<br>1week：每周K线<br>1month：每月K线 |
 | size | int | 否（默认为1） |-|K线数量1-600 |
 
