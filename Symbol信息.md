@@ -15,16 +15,16 @@ GET https://api.bitforex.com/api/v1/market/symbols
     "success": true,
     "data": [
         {
-            "symbol": "coin-cnyt-lvt",
-            "pricePrecision": 4,
-            "amountPrecision": 4,
-            "minOrderAmount":100     
-        },
-        {
             "symbol": "coin-usdt-btc",
             "pricePrecision": 2,
             "amountPrecision": 4,
             "minOrderAmount":0.002   
+        },
+        {
+            "symbol": "coin-usdt-eth",
+            "pricePrecision": 2,
+            "amountPrecision": 4,
+            "minOrderAmount":0.02   
         }
     ]
 }
