@@ -2,13 +2,11 @@
 
 > 请求格式：GET
 
-> 请求频率：5次/10s
-
 > 参数
 
 | 参数名 | 类型 | 是否必填 | 默认值 | 描述 |
 | --- | --- | --- | --- |--- |
-| symbol | String | 是 |-|交易对类型，如coin-usd-btc、coin-usd-eth等 |
+| symbol | String | 是 |-|交易对类型，如coin-usdt-btc、coin-usdt-eth等 |
 
 > 示例
 ```
