@@ -1,4 +1,4 @@
-> 接口地址：https://www.bitforex.com/api/v1/market/symbols  
+> 接口地址：https://api.bitforex.com/api/v1/market/symbols  
 
 > 请求格式：GET
 
@@ -9,7 +9,7 @@
 > 示例
 ```
 # request
-GET https://www.bitforex.com/api/v1/market/symbols
+GET https://api.bitforex.com/api/v1/market/symbols
 # Response
 {
     "success": true,
