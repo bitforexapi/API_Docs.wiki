@@ -1,4 +1,4 @@
-> 接口地址：https://api.bitforex.com/api/v1/market/kline  
+> 接口地址：https://api.bitforex.com/api/v1/future/kline  
 
 > 请求格式：GET
 
@@ -13,7 +13,7 @@
 > 示例
 ```
 # request
-GET https://api.bitforex.com/api/v1/market/kline
+GET https://api.bitforex.com/api/v1/future/kline
 # Response
 {
 	"success": true,
