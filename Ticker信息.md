@@ -1,6 +1,5 @@
 > 接口地址：
 https://api.bitforex.com/api/v1/market/ticker  
-https://api.bitforex.com/api/v1/trade/ticker
 
 > 请求格式：GET
 
